@@ -20,5 +20,5 @@
 I am a **collector, translator, and developer** deeply enveloped in the world of open-source software. Based in **Czechia**, I focus on building and localizing tools that make the decentralized web more accessible.
 
 > I like projects where UX meets systems constraints: packaging, compositing, startup paths, runtime models, and "make it shippable".
-> Becouse it is what it is
+> Because it is what it is
 
