@@ -5,7 +5,7 @@
 
 
 <p align="center">
-  <img alt="theokeist mark" src="https://github.com/theokeist/theokeist/blob/main/theokeist.svg?raw=true" />
+  <img alt="theokeist mark" src="https://github.com/the-keyst/the-keyst/blob/main/theokeist.svg?raw=true" />
 </p>
 
 <p align="center">
